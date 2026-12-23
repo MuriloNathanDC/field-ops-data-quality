@@ -8,6 +8,10 @@ A reproducible, independent portfolio case study combining business requirements
 
 [Portuguese portfolio case study](https://murilonathandc.github.io/MuriloNathanDC/projetos/field-ops-data-quality.html)
 
+![Conceptual field operations cover](assets/field-operations-cover.png)
+
+*AI-generated conceptual illustration, not an actual company product or field operation.*
+
 ## 1. Business problem
 
 In field operations, teams record the outcome of assigned tasks using mobile devices. Connectivity is intermittent, devices may be shared or restarted, and events can remain offline for hours before reaching a backend. A B2B SaaS product must deliver reliable records across customers and devices, not merely successful API responses.
@@ -30,6 +34,12 @@ My professional focus includes working with operational stakeholders and technic
 - Connect collection quality to analytics requirements, including completeness, uniqueness, consistency, timeliness and traceability.
 
 This repository demonstrates the engineering approach with a standalone Python implementation, synthetic fixtures and a proposed UAT plan. It does not claim that the example rules, metrics or code were deployed in my employer's environment.
+
+### Illustrative functional screens
+
+![Original fictional mobile screens: conditional data capture, offline queue and synchronization result](assets/field-operations-screens.png)
+
+*AI-generated original concept screens with synthetic identifiers. They illustrate requirements and are not screenshots of a working application or evidence of a completed device test.*
 
 ### Requirements-to-data traceability
 
