@@ -1,0 +1,162 @@
+[
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-4000-8000-000000000001",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-4000-8000-000000000001",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T14:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-4000-8000-000000000001",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-conflict",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000002",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "blocked",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": "access_unavailable"
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000003",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": null,
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000004",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 100,
+      "longitude": -45.678,
+      "accuracy_m": 15
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000005",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000006",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": "12.345",
+      "longitude": -45.678,
+      "accuracy_m": 15
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000007",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "completed",
+    "captured_at": "2026-01-01T13:10:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  },
+  {
+    "schema_version": "1.0",
+    "event_id": "00000000-0000-0000-4000-800000000008",
+    "tenant_id": "demo-tenant",
+    "task_id": "demo-task-001",
+    "operator_id": "demo-operator",
+    "status": "blocked",
+    "captured_at": "2026-01-01T09:30:00Z",
+    "received_at": "2026-01-01T13:00:00Z",
+    "location": {
+      "latitude": 12.345,
+      "longitude": -45.678,
+      "accuracy_m": 15.0
+    },
+    "blocked_reason": null
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "metrics": {
+    "received": 10,
+    "accepted": 2,
+    "quarantined": 7,
+    "replays": 1
+  },
+  "accepted": [
+    {
+      "schema_version": "1.0",
+      "event_id": "00000000-0000-4000-8000-000000000001",
+      "tenant_id": "demo-tenant",
+      "task_id": "demo-task-001",
+      "operator_id": "demo-operator",
+      "status": "completed",
+      "captured_at": "2026-01-01T09:30:00Z",
+      "received_at": "2026-01-01T13:00:00Z",
+      "location": {
+        "latitude": 12.345,
+        "longitude": -45.678,
+        "accuracy_m": 15.0
+      },
+      "blocked_reason": null
+    },
+    {
+      "schema_version": "1.0",
+      "event_id": "00000000-0000-0000-4000-800000000002",
+      "tenant_id": "demo-tenant",
+      "task_id": "demo-task-001",
+      "operator_id": "demo-operator",
+      "status": "blocked",
+      "captured_at": "2026-01-01T09:30:00Z",
+      "received_at": "2026-01-01T13:00:00Z",
+      "location": {
+        "latitude": 12.345,
+        "longitude": -45.678,
+        "accuracy_m": 15.0
+      },
+      "blocked_reason": "access_unavailable"
+    }
+  ],
+  "quarantined": [
+    {
+      "index": 2,
+      "code": "EVENT_ID_CONFLICT"
+    },
+    {
+      "index": 4,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "operator_id",
+          "type": "string_type",
+          "message": "Input should be a valid string"
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "location.latitude",
+          "type": "less_than_equal",
+          "message": "Input should be less than or equal to 90"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "captured_at",
+          "type": "value_error",
+          "message": "Value error, expected ISO 8601 timestamp with explicit timezone"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "location.latitude",
+          "type": "float_type",
+          "message": "Input should be a valid number"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "$",
+          "type": "value_error",
+          "message": "Value error, capture exceeds the illustrative 5-minute clock-skew tolerance"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "code": "CONTRACT_VIOLATION",
+      "errors": [
+        {
+          "field": "$",
+          "type": "value_error",
+          "message": "Value error, blocked events require a reason; completed events forbid it"
+        }
+      ]
+    }
+  ],
+  "replays": [
+    {
+      "index": 1,
+      "code": "IDEMPOTENT_REPLAY"
+    }
+  ]
+}
